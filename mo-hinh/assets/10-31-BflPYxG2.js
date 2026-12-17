@@ -1,0 +1,195 @@
+const n=String.raw`
+title: Động học của chuyển động tròn đều
+# I
+@TH Một radian là
+*A. góc ở tâm chắn một cung có độ dài bằng bán kính đường tròn.
+B. góc ở tâm chắn nửa đường tròn.
+C. góc bằng 1°.
+D. góc ở tâm chắn một cung có độ dài bằng đường kính.
+> $\theta = s/r$; $\theta = 1$ rad khi $s = r$.
+
+@TH Tốc độ góc của một vật chuyển động tròn đều được tính bằng
+A. $\omega = \Delta\theta\cdot\Delta t$, đơn vị rad.
+*B. $\omega = \dfrac{\Delta\theta}{\Delta t}$, đơn vị rad/s.
+C. $\omega = \dfrac{\Delta t}{\Delta\theta}$, đơn vị s/rad.
+D. $\omega = \dfrac{s}{\Delta t}$, đơn vị m/s.
+> Góc quét được trong một đơn vị thời gian.
+
+@TH Chu kì $T$ và tốc độ góc $\omega$ của chuyển động tròn đều liên hệ với nhau bởi
+A. $T = 2\pi\omega$.
+B. $T = \dfrac{\omega}{2\pi}$.
+*C. $T = \dfrac{2\pi}{\omega}$.
+D. $T = \omega^2$.
+> Một vòng ứng với góc $2\pi$ rad.
+
+@TH Trong chuyển động tròn đều, vectơ vận tốc của vật
+A. không đổi cả về hướng và độ lớn.
+B. luôn hướng vào tâm quỹ đạo.
+C. có độ lớn tăng dần.
+*D. có phương tiếp tuyến với quỹ đạo và độ lớn không đổi.
+> Hướng thay đổi liên tục, độ lớn không đổi.
+
+@VD Góc 120° bằng
+*A. $\dfrac{2\pi}{3}$ rad.
+B. $\dfrac{\pi}{3}$ rad.
+C. $\dfrac{3\pi}{4}$ rad.
+D. 120 rad.
+> $120\cdot\dfrac{\pi}{180}$.
+
+@VD Tốc độ góc của kim giây đồng hồ là
+A. $2\pi$ rad/s.
+*B. $\dfrac{\pi}{30}$ rad/s.
+C. $\dfrac{\pi}{60}$ rad/s.
+D. $60\pi$ rad/s.
+> $T = 60$ s.
+
+@VD Một bánh xe quay đều 300 vòng/phút. Tốc độ góc của bánh xe xấp xỉ
+A. 5 rad/s.
+B. 300 rad/s.
+*C. 31,4 rad/s.
+D. 15,7 rad/s.
+> $f = 5$ Hz, $\omega = 2\pi f$.
+
+@VD Một điểm trên vành bánh xe bán kính 0,5 m quay đều với tốc độ góc 10 rad/s. Tốc độ của điểm đó là
+A. 20 m/s.
+B. 0,05 m/s.
+C. 10 m/s.
+*D. 5 m/s.
+> $v = \omega r$.
+
+@VD Một xe đạp chạy đều với tốc độ 18 km/h. Bánh xe có bán kính 0,35 m và lăn không trượt. Tốc độ góc của bánh xe xấp xỉ
+*A. 14,3 rad/s.
+B. 51,4 rad/s.
+C. 1,75 rad/s.
+D. 6,3 rad/s.
+> $\omega = 5/0{,}35$.
+
+@VD Một vệ tinh chuyển động tròn đều quanh Trái Đất với chu kì 90 phút. Tốc độ góc của vệ tinh xấp xỉ
+A. 0,07 rad/s.
+*B. $1{,}16\cdot 10^{-3}$ rad/s.
+C. $7{,}3\cdot 10^{-5}$ rad/s.
+D. 4,2 rad/s.
+> $\dfrac{2\pi}{5400}$.
+
+@VD Một vật chuyển động trên đường tròn bán kính 2 m quét được góc $\dfrac{\pi}{4}$ rad. Độ dài cung mà vật đi được xấp xỉ
+A. 0,39 m.
+B. 0,79 m.
+*C. 1,57 m.
+D. 6,28 m.
+> $s = r\theta$.
+
+@VD Kim phút của một đồng hồ dài 10 cm. Tốc độ của đầu kim phút xấp xỉ
+A. 0,1 m/s.
+B. $1{,}7\cdot 10^{-3}$ m/s.
+C. $1{,}05\cdot 10^{-2}$ m/s.
+*D. $1{,}7\cdot 10^{-4}$ m/s.
+> $\omega = \dfrac{2\pi}{3600}$, $v = 0{,}1\omega$.
+
+@VD Tốc độ góc của Trái Đất trong chuyển động tự quay quanh trục (chu kì 24 giờ) xấp xỉ
+*A. $7{,}27\cdot 10^{-5}$ rad/s.
+B. $2{,}0\cdot 10^{-7}$ rad/s.
+C. 0,26 rad/s.
+D. $4{,}36\cdot 10^{-3}$ rad/s.
+> $\dfrac{2\pi}{86400}$.
+
+@VDC Kim phút của một đồng hồ dài gấp 1,2 lần kim giờ. Tỉ số giữa tốc độ của đầu kim phút và đầu kim giờ là
+A. 12.
+*B. 14,4.
+C. 10.
+D. 1,2.
+> $\dfrac{\omega_p}{\omega_g} = 12$, nhân với tỉ số bán kính 1,2.
+
+@VDC Coi Trái Đất là quả cầu bán kính 6400 km tự quay với chu kì 24 giờ. Tốc độ dài của một điểm trên mặt đất ở vĩ độ 60° xấp xỉ
+A. 465 m/s.
+B. 403 m/s.
+*C. 233 m/s.
+D. 116 m/s.
+> Bán kính quỹ đạo $r = R\cos 60^\circ = 3200$ km.
+
+@VDC Lúc 12 giờ, kim giờ và kim phút trùng nhau. Lần tiếp theo hai kim trùng nhau là sau khoảng
+A. 60 phút.
+B. 1 giờ 10 phút.
+C. 55 phút.
+*D. 1 giờ 5 phút 27 giây.
+> Kim phút quay hơn kim giờ đúng một vòng: $t\left(\dfrac{2\pi}{60} - \dfrac{2\pi}{720}\right) = 2\pi$ nên $t = \dfrac{720}{11}$ phút.
+
+@VDC Một đĩa tròn quay đều quanh trục qua tâm. Điểm A ở vành đĩa có tốc độ 0,6 m/s, điểm B nằm trên cùng bán kính, gần trục hơn A 10 cm, có tốc độ 0,4 m/s. Bán kính của đĩa là
+*A. 30 cm.
+B. 20 cm.
+C. 15 cm.
+D. 60 cm.
+> $\omega = \dfrac{0{,}6 - 0{,}4}{0{,}1} = 2$ rad/s, $R = 0{,}6/2$.
+
+@VDC Xe đạp có đĩa 48 răng, líp 16 răng, bánh xe bán kính 0,35 m. Người đạp đều 1 vòng/s và bánh xe lăn không trượt. Tốc độ của xe xấp xỉ
+A. 2,2 m/s.
+*B. 6,6 m/s.
+C. 3,3 m/s.
+D. 13,2 m/s.
+> Líp và bánh sau quay 3 vòng/s: $v = 2\pi\cdot 0{,}35\cdot 3$.
+
+# II
+@ Một đĩa tròn bán kính 20 cm quay đều với 120 vòng/phút.
+a) TH Đ Tần số quay của đĩa là 2 Hz.
+> $120/60$.
+b) VD Đ Tốc độ góc của đĩa xấp xỉ 12,6 rad/s.
+> $\omega = 4\pi$.
+c) VD S Một điểm ở vành đĩa có tốc độ 2,4 m/s.
+> $4\pi\cdot 0{,}2 \approx 2{,}51$ m/s.
+d) VDC S Một điểm cách tâm 10 cm có tốc độ góc bằng một nửa tốc độ góc của điểm ở vành đĩa.
+> Mọi điểm trên đĩa có cùng tốc độ góc; chỉ tốc độ dài giảm một nửa.
+
+@ Một vệ tinh địa tĩnh chuyển động tròn đều quanh Trái Đất với chu kì 24 giờ, bán kính quỹ đạo 42 000 km.
+a) TH Đ Vệ tinh có chu kì bằng chu kì tự quay của Trái Đất.
+> Vì vậy vệ tinh đứng yên so với mặt đất.
+b) VD Đ Tốc độ góc của vệ tinh xấp xỉ $7{,}27\cdot 10^{-5}$ rad/s.
+> $\dfrac{2\pi}{86400}$.
+c) VD S Tốc độ dài của vệ tinh xấp xỉ 30,5 km/s.
+> $7{,}27\cdot 10^{-5}\cdot 4{,}2\cdot 10^7 \approx 3053$ m/s $\approx 3{,}05$ km/s.
+d) VDC Đ Trong 1 giờ, vệ tinh đi được quãng đường khoảng 11 000 km.
+> $\dfrac{2\pi\cdot 42000}{24} \approx 10996$ km.
+
+@ Một đồng hồ có kim giờ dài 3 cm và kim phút dài 4 cm.
+a) TH Đ Chu kì quay của kim phút là 1 giờ.
+> Kim phút quay một vòng mỗi giờ.
+b) VD S Tốc độ góc của kim giờ lớn gấp 12 lần tốc độ góc của kim phút.
+> Ngược lại: kim phút quay nhanh gấp 12 lần kim giờ.
+c) VD Đ Tỉ số giữa tốc độ của đầu kim phút và đầu kim giờ là 16.
+> $12\cdot\dfrac{4}{3}$.
+d) VDC Đ Kể từ lúc 12 giờ, hai kim vuông góc với nhau lần đầu tiên sau khoảng 16,4 phút.
+> $t\cdot\dfrac{2\pi\cdot 11}{720} = \dfrac{\pi}{2}$ nên $t = \dfrac{720}{44} \approx 16{,}4$ phút.
+
+@ Một xe đạp chuyển động đều trên đường thẳng với tốc độ 18 km/h. Bánh xe có đường kính 70 cm và lăn không trượt.
+a) TH Đ Tốc độ của xe là 5 m/s.
+> $18/3{,}6$.
+b) VD Đ Tốc độ góc của bánh xe xấp xỉ 14,3 rad/s.
+> $5/0{,}35$.
+c) VD S Mỗi phút bánh xe quay khoảng 68 vòng.
+> $f = \dfrac{14{,}3}{2\pi} \approx 2{,}27$ Hz, tức khoảng 136 vòng/phút.
+d) VDC S Điểm ở vành bánh xe đang tiếp xúc với mặt đường có tốc độ đối với mặt đường bằng 5 m/s.
+> Bánh lăn không trượt nên điểm tiếp xúc đứng yên tức thời so với mặt đường.
+
+# III
+@VD Đổi góc 150° ra radian (làm tròn đến hai chữ số thập phân).
+= 2,62 rad
+> $\dfrac{5\pi}{6}$.
+
+@VD Một cánh quạt quay đều 600 vòng/phút. Tốc độ góc của cánh quạt là bao nhiêu rad/s (làm tròn đến một chữ số thập phân)?
+= 62,8 rad/s
+> $2\pi\cdot 10$.
+
+@VD Đầu một cánh quạt dài 0,4 m quay đều với tốc độ góc 50 rad/s. Tốc độ của đầu cánh quạt là bao nhiêu m/s?
+= 20 m/s
+> $50\cdot 0{,}4$.
+
+@VDC Coi Trái Đất là quả cầu bán kính 6400 km tự quay với chu kì 24 giờ. Tốc độ dài của một điểm ở vĩ độ 45° là bao nhiêu m/s (làm tròn đến hàng đơn vị)?
+= 329 m/s
+> $\dfrac{2\pi}{86400}\cdot 6{,}4\cdot 10^6\cos 45^\circ$.
+
+@VDC Lúc 12 giờ, kim giờ và kim phút trùng nhau. Sau bao nhiêu phút thì hai kim trùng nhau lần tiếp theo (làm tròn đến một chữ số thập phân)?
+= 65,5 phút
+> $\dfrac{720}{11} \approx 65{,}45$.
+
+@VDC Xe đạp có đĩa 44 răng, líp 11 răng, bánh xe bán kính 0,33 m. Người đạp đều 60 vòng/phút, bánh xe lăn không trượt. Tốc độ của xe là bao nhiêu m/s (làm tròn đến một chữ số thập phân)?
+= 8,3 m/s
+> Bánh sau quay 4 vòng/s: $2\pi\cdot 0{,}33\cdot 4 \approx 8{,}29$.
+`;export{n as default};
