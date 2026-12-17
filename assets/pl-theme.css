@@ -131,3 +131,57 @@ body>#root header.sticky{display:none!important}
 .plx-sec-h span{width:32px;height:32px;font-size:15px;box-shadow:2px 2px 0 var(--edge)}
 .plx-sec-b{max-width:980px}
 @media (max-width:620px){.plx-sec-h{font-size:19px}.plx-toc{padding:12px}.plx-toc ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px}.plx-toc button{font-size:13px;padding:5px 4px;gap:6px}.plx-toc button b{width:22px;height:22px;font-size:12px}}
+/* ===== Bàn thí nghiệm: bước thao tác đi cùng mô hình, đồ thị nằm trong phần Quan sát ===== */
+.plx-sec-wide .plx-sec-b{max-width:none}
+.plx-work{display:grid;gap:18px;align-items:start}
+.plx-guide{border:2px solid var(--ink);border-radius:18px;background:var(--surface);padding:14px;box-shadow:4px 4px 0 var(--ink)}
+.plx-guide-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;font-family:var(--font-head)}
+.plx-guide-top b{font-size:15px}
+.plx-guide-top span{font-size:12.5px;font-weight:700;color:var(--brand);background:color-mix(in oklab,var(--brand) 12%,transparent);border-radius:999px;padding:3px 10px}
+.plx-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.plx-step{border:1.5px solid var(--line);border-radius:14px;padding:10px 11px;background:var(--bg);transition:border-color .2s,background .2s}
+.plx-step.done{opacity:.78}
+.plx-step.on{border-color:var(--brand);background:color-mix(in oklab,var(--brand) 7%,var(--surface));box-shadow:0 0 0 3px color-mix(in oklab,var(--brand) 18%,transparent)}
+.plx-step-b{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:none;border:0;padding:0;font:inherit;font-size:14.5px;line-height:1.5;color:inherit;cursor:pointer}
+.plx-step-b b{flex:0 0 26px;height:26px;border-radius:999px;display:grid;place-items:center;font-size:13px;background:var(--surface-2);border:1.5px solid var(--line)}
+.plx-step.on .plx-step-b b{background:var(--brand);border-color:var(--brand);color:#fff}
+.plx-step.done .plx-step-b b{background:color-mix(in oklab,var(--ok,#0f9d63) 18%,transparent);border-color:var(--ok,#0f9d63)}
+.plx-where{margin:6px 0 0 36px;font-size:12.5px;font-weight:600;color:var(--muted)}
+.plx-step.on .plx-where{color:var(--brand)}
+.plx-step-nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0 36px}
+.plx-nb{border:1.5px solid var(--ink);border-radius:999px;background:var(--surface);padding:5px 10px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:inherit}
+.plx-nb-p{background:var(--brand);border-color:var(--brand);color:#fff}
+.plx-dots{display:none;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.plx-dots button{width:30px;height:30px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:inherit}
+.plx-dots button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.plx-dots button.done{border-color:var(--ok,#0f9d63)}
+.plx-run{min-width:0}
+.plx-runbox{display:grid;gap:14px;min-width:0}
+.plx-runbox>.plx-col-b{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;align-items:start}
+.plx-runbox>.plx-col-b>*{margin:0!important}
+.plx-c-part+.plx-c-part{margin-top:18px;padding-top:14px;border-top:1.5px dashed var(--line)}
+.plx-c-h{font-size:14px;font-weight:800;margin:0 0 10px}
+.plx-obs{display:grid;gap:16px;align-items:start}
+.plx-obs-t{border:1.5px solid var(--line);border-radius:16px;background:var(--surface);padding:14px 16px}
+.plx-obs-tip{margin:12px 0 0;font-size:13px;color:var(--muted);border-top:1.5px dashed var(--line);padding-top:10px}
+.plx-slot-obs{min-width:0}
+.plx-slot-obs:not(:has([data-area=C])){display:none}
+.plx-obs:not(:has([data-area=C])) .plx-obs-tip{display:none}
+[data-area]{position:relative}
+.plx-secs[data-aa="A"] [data-area="A"],.plx-secs[data-aa="B"] [data-area="B"],.plx-secs[data-aa="T"] [data-area="T"],.plx-secs[data-aa="C"] [data-area="C"]{outline:3px solid var(--brand);outline-offset:3px;border-radius:18px;animation:plxPulse 1.6s ease-out 2}
+.plx-secs[data-aa="A"] [data-area="A"]::after,.plx-secs[data-aa="B"] [data-area="B"]::after,.plx-secs[data-aa="T"] [data-area="T"]::after,.plx-secs[data-aa="C"] [data-area="C"]::after{content:var(--plx-step) " làm ở đây";position:absolute;top:8px;right:8px;z-index:6;background:var(--brand);color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+@keyframes plxPulse{0%{box-shadow:0 0 0 0 color-mix(in oklab,var(--brand) 45%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
+@media (min-width:1024px){
+ .plx-work{grid-template-columns:300px minmax(0,1fr)}
+ .plx-guide{position:sticky;top:80px;max-height:calc(100vh - 96px);overflow:auto}
+ .plx-obs{grid-template-columns:minmax(0,330px) minmax(0,1fr)}
+ .plx-obs:not(:has([data-area=C])){grid-template-columns:minmax(0,1fr)}
+ .plx-obs-t{position:sticky;top:80px}
+}
+@media (max-width:1023px){
+ .plx-guide{position:sticky;top:64px;z-index:20;padding:10px 12px;box-shadow:0 6px 14px -8px rgba(0,0,0,.35)}
+ .plx-dots{display:flex}
+ .plx-step:not(.on){display:none}
+ .plx-step{padding:8px 10px}
+ .plx-guide-top{margin-bottom:8px}
+}
