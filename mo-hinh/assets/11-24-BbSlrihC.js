@@ -1,0 +1,197 @@
+const n=String.raw`
+title: Nguồn điện
+# I
+@TH Nguồn điện có tác dụng
+*A. duy trì hiệu điện thế giữa hai cực để tạo ra dòng điện trong mạch kín.
+B. tạo ra các electron mới trong mạch.
+C. làm tăng điện trở của mạch ngoài.
+D. tích trữ điện tích như một tụ điện.
+> Nguồn điện dùng lực lạ tách điện tích, giữ hai cực ở hai điện thế khác nhau.
+
+@TH Suất điện động của nguồn điện được xác định bằng
+A. $\mathscr{E} = Aq$.
+*B. $\mathscr{E} = \dfrac{A}{q}$.
+C. $\mathscr{E} = \dfrac{q}{A}$.
+D. $\mathscr{E} = IR$.
+> Công của lực lạ khi dịch chuyển một đơn vị điện tích dương bên trong nguồn.
+
+@TH Bên trong nguồn điện, lực lạ làm các điện tích dương dịch chuyển
+A. cùng chiều điện trường, từ cực dương sang cực âm.
+B. theo đường cong khép kín ở mạch ngoài.
+*C. ngược chiều điện trường, từ cực âm sang cực dương.
+D. hỗn loạn không theo hướng nào.
+> Lực lạ thắng lực điện bên trong nguồn.
+
+@TH Định luật Ohm đối với toàn mạch có biểu thức
+A. $I = \dfrac{\mathscr{E}}{R}$.
+B. $I = \dfrac{\mathscr{E}}{r}$.
+C. $I = \dfrac{\mathscr{E}}{R - r}$.
+*D. $I = \dfrac{\mathscr{E}}{R + r}$.
+> Tổng điện trở mạch ngoài và điện trở trong.
+
+@VD Lực lạ thực hiện công 12 J khi dịch chuyển điện lượng 2 C bên trong nguồn. Suất điện động của nguồn là
+*A. 6 V.
+B. 24 V.
+C. 0,17 V.
+D. 10 V.
+> $\mathscr{E} = \dfrac{12}{2}$.
+
+@VD Nguồn có suất điện động 12 V, điện trở trong 1 Ω mắc với điện trở 5 Ω. Cường độ dòng điện trong mạch là
+A. 2,4 A.
+*B. 2 A.
+C. 12 A.
+D. 3 A.
+> $I = \dfrac{12}{5 + 1}$.
+
+@VD Nguồn có suất điện động 9 V, điện trở trong 1 Ω mắc với điện trở 8 Ω. Hiệu điện thế giữa hai cực nguồn là
+A. 9 V.
+B. 1 V.
+*C. 8 V.
+D. 7 V.
+> $I = 1$ A, $U = \mathscr{E} - Ir$.
+
+@VD Nguồn có suất điện động 6 V, điện trở trong 0,5 Ω bị nối tắt hai cực. Cường độ dòng đoản mạch là
+A. 3 A.
+B. 6 A.
+C. 0,5 A.
+*D. 12 A.
+> $I = \dfrac{\mathscr{E}}{r}$.
+
+@VD Đồ thị biểu diễn hiệu điện thế giữa hai cực một nguồn theo cường độ dòng điện. Suất điện động và điện trở trong của nguồn là
+fig: graph | I (A) | U (V) | 0,3,1 | 0,6,2 | 0,6 3,0
+*A. 6 V và 2 Ω.
+B. 3 V và 2 Ω.
+C. 6 V và 0,5 Ω.
+D. 3 V và 0,5 Ω.
+> Tại $I = 0$: $U = \mathscr{E}$; độ dốc $r = \dfrac{6}{3}$.
+
+@VD Bốn pin giống nhau, mỗi pin 1,5 V và 0,5 Ω, ghép nối tiếp. Suất điện động và điện trở trong của bộ là
+A. 1,5 V và 2 Ω.
+*B. 6 V và 2 Ω.
+C. 6 V và 0,125 Ω.
+D. 1,5 V và 0,125 Ω.
+> Cộng suất điện động và cộng điện trở trong.
+
+@VD Ba pin giống nhau, mỗi pin 1,5 V và 0,6 Ω, ghép song song. Suất điện động và điện trở trong của bộ là
+A. 4,5 V và 1,8 Ω.
+B. 4,5 V và 0,2 Ω.
+*C. 1,5 V và 0,2 Ω.
+D. 1,5 V và 1,8 Ω.
+> Suất điện động không đổi, điện trở trong chia 3.
+
+@VD Nguồn có suất điện động và điện trở trong không đổi. Khi tăng điện trở mạch ngoài thì
+A. cường độ dòng điện tăng.
+B. hiệu điện thế mạch ngoài giảm.
+C. độ giảm thế bên trong nguồn tăng.
+*D. hiệu điện thế mạch ngoài tăng.
+> $I$ giảm nên $U = \mathscr{E} - Ir$ tăng.
+
+@VD Nguồn có suất điện động 12 V, điện trở trong 2 Ω. Để hiệu điện thế mạch ngoài là 10 V thì điện trở mạch ngoài phải bằng
+*A. 10 Ω.
+B. 5 Ω.
+C. 12 Ω.
+D. 8 Ω.
+> Độ giảm thế trong 2 V nên $I = 1$ A.
+
+@VDC Mắc điện trở 2 Ω vào một nguồn thì dòng điện là 2 A; thay bằng điện trở 5 Ω thì dòng điện là 1 A. Suất điện động và điện trở trong của nguồn là
+A. 4 V và 2 Ω.
+*B. 6 V và 1 Ω.
+C. 5 V và 0,5 Ω.
+D. 8 V và 2 Ω.
+> $\mathscr{E} = 2(2 + r) = 1(5 + r)$.
+
+@VDC Mắc vôn kế lí tưởng vào hai cực một nguồn để hở thì vôn kế chỉ 12 V. Mắc thêm điện trở 10 Ω vào hai cực thì vôn kế chỉ 10 V. Điện trở trong của nguồn là
+A. 1 Ω.
+B. 0,5 Ω.
+*C. 2 Ω.
+D. 2,4 Ω.
+> $\mathscr{E} = 12$ V, $I = 1$ A, $r = \dfrac{12 - 10}{1}$.
+
+@VDC Hai nguồn $\mathscr{E}_1 = 6$ V, $r_1 = 1$ Ω và $\mathscr{E}_2 = 3$ V, $r_2 = 0{,}5$ Ω ghép nối tiếp cùng chiều rồi mắc với điện trở 3 Ω. Hiệu điện thế giữa hai cực của nguồn thứ hai là
+A. 3 V.
+B. 1 V.
+C. 2,5 V.
+*D. 2 V.
+> $I = \dfrac{9}{4{,}5} = 2$ A; $U_2 = 3 - 2\cdot 0{,}5$.
+
+@VDC Hai nguồn giống nhau ($\mathscr{E}$, r). Mắc chúng nối tiếp hoặc song song rồi nối với cùng điện trở R thì dòng điện qua R như nhau. Khi đó
+*A. $R = r$.
+B. $R = 2r$.
+C. $R = \dfrac{r}{2}$.
+D. $R = 4r$.
+> $\dfrac{2\mathscr{E}}{R + 2r} = \dfrac{\mathscr{E}}{R + \dfrac{r}{2}}$.
+
+@VDC Nguồn có suất điện động 12 V, điện trở trong 1 Ω mắc với $R_1 = 3$ Ω nối tiếp biến trở $R_x$. Để hiệu điện thế giữa hai đầu biến trở là 8 V thì $R_x$ bằng
+A. 4 Ω.
+*B. 8 Ω.
+C. 6 Ω.
+D. 12 Ω.
+> $\dfrac{12R_x}{4 + R_x} = 8$.
+
+# II
+@ Nguồn có suất điện động 12 V, điện trở trong 1 Ω mắc với điện trở $R = 5$ Ω.
+a) TH Đ Bên trong nguồn, dòng điện đi từ cực âm sang cực dương.
+> Lực lạ đưa điện tích dương về cực dương.
+b) VD Đ Cường độ dòng điện trong mạch là 2 A.
+> $\dfrac{12}{6}$.
+c) VD S Hiệu điện thế giữa hai cực nguồn là 12 V.
+> $U = 12 - 2\cdot 1 = 10$ V.
+d) VDC Đ Mắc thêm một điện trở 5 Ω song song với R thì dòng điện qua nguồn xấp xỉ 3,43 A.
+> Mạch ngoài 2,5 Ω; $I = \dfrac{12}{3{,}5}$.
+
+@ Đồ thị biểu diễn hiệu điện thế giữa hai cực một nguồn theo cường độ dòng điện chạy qua nguồn.
+fig: graph | I (A) | U (V) | 0,3,1 | 0,4.5,1.5 | 0,4.5 3,0
+a) TH S Hiệu điện thế giữa hai cực nguồn tăng khi dòng điện tăng.
+> Đồ thị đi xuống: $U = \mathscr{E} - Ir$.
+b) VD Đ Suất điện động của nguồn là 4,5 V.
+> Giá trị của U khi $I = 0$.
+c) VD Đ Điện trở trong của nguồn là 1,5 Ω.
+> Dòng đoản mạch 3 A: $r = \dfrac{4{,}5}{3}$.
+d) VDC S Mắc nguồn với điện trở 3 Ω thì hiệu điện thế giữa hai cực là 1,5 V.
+> $I = \dfrac{4{,}5}{4{,}5} = 1$ A, $U = 3$ V.
+
+@ Sáu pin giống nhau, mỗi pin 1,5 V và 0,5 Ω, ghép thành hai dãy song song, mỗi dãy ba pin nối tiếp. Bộ nguồn mắc với điện trở 3,75 Ω.
+a) TH Đ Hai dãy có cùng suất điện động.
+> Hai dãy giống nhau.
+b) VD Đ Suất điện động của bộ nguồn là 4,5 V.
+> Mỗi dãy $3\cdot 1{,}5$.
+c) VD S Điện trở trong của bộ nguồn là 1,5 Ω.
+> Mỗi dãy 1,5 Ω, hai dãy song song: 0,75 Ω.
+d) VDC Đ Dòng điện qua mỗi pin là 0,5 A.
+> $I = \dfrac{4{,}5}{3{,}75 + 0{,}75} = 1$ A chia đều hai dãy.
+
+@ Mắc điện trở $R_1 = 4$ Ω vào một nguồn thì hiệu điện thế mạch ngoài là 8 V; thay bằng $R_2 = 10$ Ω thì hiệu điện thế mạch ngoài là 10 V.
+a) TH Đ Khi có dòng điện, hiệu điện thế mạch ngoài nhỏ hơn suất điện động.
+> Có độ giảm thế trên điện trở trong.
+b) VD S Cường độ dòng điện khi mắc $R_1$ là 0,5 A.
+> $I_1 = \dfrac{8}{4} = 2$ A.
+c) VD Đ Điện trở trong của nguồn là 2 Ω.
+> $8 + 2r = 10 + 1\cdot r$.
+d) VDC S Dòng đoản mạch của nguồn là 12 A.
+> $\mathscr{E} = 12$ V, $I = \dfrac{12}{2} = 6$ A.
+
+# III
+@VD Nguồn có suất điện động 9 V. Công của lực lạ khi dịch chuyển điện lượng 5 C bên trong nguồn là bao nhiêu J?
+= 45 J
+> $A = \mathscr{E}q$.
+
+@VD Nguồn có suất điện động 6 V, điện trở trong 1 Ω mắc với điện trở 11 Ω. Cường độ dòng điện là bao nhiêu A?
+= 0,5 A
+> $\dfrac{6}{12}$.
+
+@VD Nguồn có suất điện động 12 V, điện trở trong 0,5 Ω mắc với điện trở 5,5 Ω. Hiệu điện thế mạch ngoài là bao nhiêu V?
+= 11 V
+> $I = 2$ A, $U = 2\cdot 5{,}5$.
+
+@VDC Mắc điện trở 1 Ω vào một nguồn thì dòng điện là 3 A; thay bằng điện trở 4 Ω thì dòng điện là 1,5 A. Suất điện động của nguồn là bao nhiêu V?
+= 9 V
+> $3(1 + r) = 1{,}5(4 + r)$ nên $r = 2$ Ω.
+
+@VDC Tám pin giống nhau, mỗi pin 1,5 V và 0,5 Ω, ghép thành hai dãy song song, mỗi dãy bốn pin nối tiếp, mắc với điện trở 5 Ω. Cường độ dòng điện mạch chính là bao nhiêu A?
+= 1 A
+> $\mathscr{E}_b = 6$ V, $r_b = 1$ Ω.
+
+@VDC Nguồn có suất điện động 12 V, điện trở trong 1 Ω mắc với $R_1 = 3$ Ω nối tiếp biến trở $R_x$. Để hiệu điện thế giữa hai đầu biến trở là 6 V thì $R_x$ bằng bao nhiêu Ω?
+= 4 Ω
+> $\dfrac{12R_x}{4 + R_x} = 6$.
+`;export{n as default};

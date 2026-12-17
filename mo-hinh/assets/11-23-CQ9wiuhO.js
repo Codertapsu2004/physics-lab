@@ -1,0 +1,198 @@
+const n=String.raw`
+title: Điện trở. Định luật Ohm
+# I
+@TH Điện trở của một vật dẫn là đại lượng đặc trưng cho
+*A. mức độ cản trở dòng điện của vật dẫn.
+B. khả năng tích điện của vật dẫn.
+C. khả năng sinh công của nguồn điện.
+D. tốc độ chuyển động của electron trong vật dẫn.
+> $R = \dfrac{U}{I}$.
+
+@TH Biểu thức của định luật Ohm cho đoạn mạch chỉ có điện trở là
+A. $I = UR$.
+*B. $I = \dfrac{U}{R}$.
+C. $I = \dfrac{R}{U}$.
+D. $U = \dfrac{I}{R}$.
+> Cường độ dòng điện tỉ lệ thuận với hiệu điện thế.
+
+@TH Đường đặc trưng vôn ampe (đồ thị I theo U) của một vật dẫn tuân theo định luật Ohm là
+A. một đường cong đi qua gốc tọa độ.
+B. một đường thẳng song song với trục U.
+*C. một đoạn thẳng đi qua gốc tọa độ.
+D. một đường hypebol.
+> $I$ tỉ lệ thuận với $U$.
+
+@TH Khi nhiệt độ tăng, điện trở của dây kim loại
+A. giảm.
+B. không đổi.
+C. giảm rồi tăng.
+*D. tăng.
+> Dao động nhiệt của ion mạng tinh thể tăng, cản trở electron nhiều hơn.
+
+@VD Đặt hiệu điện thế 12 V vào hai đầu một điện trở thì dòng điện qua nó là 0,5 A. Giá trị điện trở là
+*A. 24 Ω.
+B. 6 Ω.
+C. 12,5 Ω.
+D. 0,04 Ω.
+> $R = \dfrac{12}{0{,}5}$.
+
+@VD Một dây đồng dài 10 m, tiết diện 0,5 mm², điện trở suất $1{,}7\cdot 10^{-8}$ Ω·m. Điện trở của dây là
+A. 3,4 Ω.
+*B. 0,34 Ω.
+C. 0,034 Ω.
+D. 0,17 Ω.
+> $R = \rho\dfrac{l}{S}$.
+
+@VD Đồ thị biểu diễn cường độ dòng điện theo hiệu điện thế của hai điện trở $R_1$ và $R_2$. Mắc nối tiếp hai điện trở, điện trở tương đương của đoạn mạch là
+fig: graph | U (V) | I (A) | 0,6,2 | 0,3,1 | R1: 0,0 6,3 ; R2: 0,0 6,1
+A. 1,5 Ω.
+B. 4 Ω.
+*C. 8 Ω.
+D. 12 Ω.
+> $R_1 = \dfrac{6}{3} = 2$ Ω, $R_2 = \dfrac{6}{1} = 6$ Ω.
+
+@VD Kéo một dây kim loại cho dài gấp đôi mà thể tích không đổi. Điện trở của dây
+A. tăng 2 lần.
+B. không đổi.
+C. giảm 2 lần.
+*D. tăng 4 lần.
+> Chiều dài tăng 2 lần, tiết diện giảm 2 lần.
+
+@VD Một dây đồng có điện trở 10 Ω ở 20 °C, hệ số nhiệt điện trở $4{,}3\cdot 10^{-3}$ K⁻¹. Ở 70 °C điện trở của dây là
+*A. 12,15 Ω.
+B. 13,0 Ω.
+C. 10,43 Ω.
+D. 15 Ω.
+> $R = R_0[1 + \alpha(t - t_0)] = 10(1 + 0{,}215)$.
+
+@VD Hai điện trở 6 Ω và 3 Ω mắc song song. Điện trở tương đương là
+A. 9 Ω.
+*B. 2 Ω.
+C. 4,5 Ω.
+D. 0,5 Ω.
+> $\dfrac{6\cdot 3}{6 + 3}$.
+
+@VD Đoạn mạch gồm $R_1 = 2$ Ω mắc nối tiếp với cụm ($R_2 = 3$ Ω song song $R_3 = 6$ Ω), đặt vào hiệu điện thế 12 V. Cường độ dòng điện qua $R_1$ là
+A. 1,33 A.
+B. 6 A.
+*C. 3 A.
+D. 2 A.
+> $R_{23} = 2$ Ω, $R = 4$ Ω.
+
+@VD Hai dây dẫn cùng chất, cùng khối lượng, dây 1 dài gấp đôi dây 2. Tỉ số điện trở $\dfrac{R_1}{R_2}$ là
+A. 2.
+B. 0,5.
+C. 8.
+*D. 4.
+> Cùng thể tích nên $S_1 = \dfrac{S_2}{2}$; $\dfrac{R_1}{R_2} = 2\cdot 2$.
+
+@VD Đặt hiệu điện thế 6 V vào một điện trở thì dòng điện là 0,3 A. Tăng hiệu điện thế lên 9 V thì dòng điện là
+*A. 0,45 A.
+B. 0,6 A.
+C. 0,2 A.
+D. 0,9 A.
+> $R = 20$ Ω không đổi.
+
+@VDC Đồ thị biểu diễn cường độ dòng điện qua một bóng đèn sợi đốt theo hiệu điện thế. Khi hiệu điện thế tăng từ 4 V lên 8 V, điện trở của đèn tăng thêm
+fig: graph | U (V) | I (A) | 0,8,2 | 0,1.2,0.4 | 0,0 1,0.3 2,0.5 4,0.8 6,0.92 8,1
+A. 0 Ω.
+*B. 3 Ω.
+C. 4 Ω.
+D. 1,6 Ω.
+> $R_4 = \dfrac{4}{0{,}8} = 5$ Ω, $R_8 = \dfrac{8}{1} = 8$ Ω; đèn không tuân theo định luật Ohm vì dây tóc nóng lên.
+
+@VDC Dây tóc vonfram của một bóng đèn có điện trở 40 Ω ở 20 °C và 484 Ω khi đèn sáng bình thường. Hệ số nhiệt điện trở của vonfram là $4{,}5\cdot 10^{-3}$ K⁻¹. Nhiệt độ dây tóc khi đèn sáng bình thường xấp xỉ
+A. 2467 °C.
+B. 2690 °C.
+*C. 2487 °C.
+D. 2200 °C.
+> $\dfrac{484}{40} = 1 + \alpha\Delta t$ nên $\Delta t \approx 2467$ °C; $t = 20 + \Delta t$.
+
+@VDC Một dây dẫn đồng chất, tiết diện đều, điện trở 36 Ω được uốn thành vòng tròn kín. Hai điểm A, B trên vòng chia vòng thành hai cung có độ dài bằng $\dfrac{1}{3}$ và $\dfrac{2}{3}$ chu vi. Điện trở giữa A và B là
+A. 12 Ω.
+B. 18 Ω.
+C. 24 Ω.
+*D. 8 Ω.
+> Hai cung 12 Ω và 24 Ω mắc song song.
+
+@VDC Cắt một dây điện trở 48 Ω thành n đoạn bằng nhau rồi ghép các đoạn song song thì được điện trở 3 Ω. Giá trị của n là
+*A. 4.
+B. 16.
+C. 8.
+D. 3.
+> Mỗi đoạn $\dfrac{48}{n}$, ghép song song được $\dfrac{48}{n^2}$.
+
+@VDC Hai điện trở $R_1 = R_2 = 6$ kΩ mắc nối tiếp vào hiệu điện thế 12 V. Mắc một vôn kế có điện trở 6 kΩ vào hai đầu $R_2$. Số chỉ của vôn kế là
+A. 6 V.
+*B. 4 V.
+C. 3 V.
+D. 8 V.
+> Vôn kế song song $R_2$ cho 3 kΩ; $U_V = 12\cdot\dfrac{3}{6 + 3}$. Vôn kế điện trở nhỏ làm sai số đo lớn.
+
+# II
+@ Một dây nichrome dài 2 m, tiết diện 0,22 mm², điện trở suất $1{,}1\cdot 10^{-6}$ Ω·m, được đặt vào hiệu điện thế 20 V.
+a) TH Đ Điện trở của dây tỉ lệ thuận với chiều dài dây.
+> $R = \rho\dfrac{l}{S}$.
+b) VD Đ Điện trở của dây là 10 Ω.
+> $\dfrac{1{,}1\cdot 10^{-6}\cdot 2}{0{,}22\cdot 10^{-6}}$.
+c) VD S Cường độ dòng điện qua dây là 0,5 A.
+> $I = \dfrac{20}{10} = 2$ A.
+d) VDC Đ Gập đôi dây (hai nửa đặt sát nhau làm một dây) rồi đặt vào cùng hiệu điện thế thì dòng điện là 8 A.
+> Chiều dài giảm 2 lần, tiết diện tăng 2 lần: $R' = 2{,}5$ Ω.
+
+@ Đồ thị biểu diễn cường độ dòng điện theo hiệu điện thế của hai điện trở $R_1$ và $R_2$.
+fig: graph | U (V) | I (A) | 0,12,4 | 0,0.6,0.2 | R1: 0,0 12,0.6 ; R2: 0,0 12,0.3
+a) TH Đ Cả hai điện trở đều tuân theo định luật Ohm.
+> Đồ thị là đoạn thẳng qua gốc tọa độ.
+b) VD S Điện trở $R_1$ bằng 40 Ω.
+> $R_1 = \dfrac{12}{0{,}6} = 20$ Ω.
+c) VD Đ Mắc song song hai điện trở vào hiệu điện thế 12 V thì cường độ dòng điện mạch chính là 0,9 A.
+> $0{,}6 + 0{,}3$.
+d) VDC S Mắc nối tiếp hai điện trở vào hiệu điện thế 12 V thì hiệu điện thế giữa hai đầu $R_1$ là 8 V.
+> $U_1 = 12\cdot\dfrac{20}{60} = 4$ V.
+
+@ Một nhiệt kế điện trở dùng dây bạch kim có điện trở 20 Ω ở 0 °C, hệ số nhiệt điện trở $3{,}9\cdot 10^{-3}$ K⁻¹.
+a) TH S Điện trở của dây kim loại giảm khi nhiệt độ tăng.
+> Điện trở kim loại tăng theo nhiệt độ.
+b) VD Đ Ở 100 °C điện trở của dây là 27,8 Ω.
+> $20(1 + 0{,}39)$.
+c) VD Đ Khi đo được điện trở 23,9 Ω thì nhiệt độ là 50 °C.
+> $\dfrac{23{,}9}{20} = 1{,}195$.
+d) VDC S Đặt hiệu điện thế không đổi 2,78 V vào dây, khi nhiệt độ tăng từ 0 °C lên 100 °C thì dòng điện giảm 0,1 A.
+> $I_0 = 0{,}139$ A, $I_{100} = 0{,}1$ A, giảm 0,039 A.
+
+@ Đoạn mạch gồm $R_1 = 4$ Ω mắc nối tiếp với cụm ($R_2 = 6$ Ω song song $R_3 = 12$ Ω), đặt vào hiệu điện thế 16 V.
+a) TH Đ Hiệu điện thế giữa hai đầu $R_2$ và $R_3$ bằng nhau.
+> Hai điện trở mắc song song.
+b) VD Đ Điện trở tương đương của đoạn mạch là 8 Ω.
+> $R_{23} = 4$ Ω.
+c) VD S Cường độ dòng điện qua $R_3$ là 1 A.
+> $I = 2$ A, $U_{23} = 8$ V, $I_3 = \dfrac{8}{12} \approx 0{,}67$ A.
+d) VDC Đ Thay $R_3$ bằng một dây nối có điện trở không đáng kể thì cường độ dòng điện qua $R_1$ là 4 A.
+> $R_2$ bị nối tắt, $I = \dfrac{16}{4}$.
+
+# III
+@VD Đặt hiệu điện thế 5 V vào điện trở 20 Ω. Cường độ dòng điện là bao nhiêu A?
+= 0,25 A
+> $\dfrac{5}{20}$.
+
+@VD Dây đồng dài 100 m, tiết diện 2 mm², điện trở suất $1{,}7\cdot 10^{-8}$ Ω·m. Điện trở của dây là bao nhiêu Ω?
+= 0,85 Ω
+> $\dfrac{1{,}7\cdot 10^{-8}\cdot 100}{2\cdot 10^{-6}}$.
+
+@VD Ba điện trở giống nhau, mỗi điện trở 12 Ω, mắc song song. Điện trở tương đương là bao nhiêu Ω?
+= 4 Ω
+> $\dfrac{12}{3}$.
+
+@VDC Dây đồng có điện trở 50 Ω ở 20 °C, hệ số nhiệt điện trở $4{,}3\cdot 10^{-3}$ K⁻¹. Ở nhiệt độ bao nhiêu °C thì điện trở của dây là 60,75 Ω?
+= 70 °C
+> $\dfrac{60{,}75}{50} = 1{,}215$, $\Delta t = 50$ °C.
+
+@VDC Dây dẫn đồng chất, tiết diện đều, điện trở 48 Ω được uốn thành vòng tròn. Hai điểm A, B chia vòng thành hai cung bằng $\dfrac{1}{4}$ và $\dfrac{3}{4}$ chu vi. Điện trở giữa A và B là bao nhiêu Ω?
+= 9 Ω
+> 12 Ω song song 36 Ω.
+
+@VDC Hai điện trở 10 kΩ mắc nối tiếp vào hiệu điện thế 15 V. Mắc vôn kế có điện trở 10 kΩ vào hai đầu một điện trở. Số chỉ vôn kế là bao nhiêu V?
+= 5 V
+> Cụm song song 5 kΩ; $15\cdot\dfrac{5}{15}$.
+`;export{n as default};
