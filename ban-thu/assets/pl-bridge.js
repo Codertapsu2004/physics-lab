@@ -44,8 +44,33 @@
     }
     if (head.parentNode !== document.body || document.body.firstChild !== head) document.body.insertBefore(head, document.body.firstChild);
   }
-  addEventListener('hashchange', function () { if (!go()) paint() });
+  /* Bộ đếm lượt truy cập: chỉ gửi tên khu đang mở (ví dụ /goc/lab), không gửi gì về người xem. */
+  var cfg, last = '';
+  function cfgP() {
+    if (cfg) return cfg;
+    var at = function (rel) { return fetch(new URL(rel, location.href), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null }).catch(function () { return null }) };
+    return cfg = at('pl-config.json').then(function (c) { return c || at('../pl-config.json') }).then(function (c) {
+      if (!c || typeof c.supabaseUrl !== 'string' || typeof c.supabaseAnonKey !== 'string') return null;
+      var u = c.supabaseUrl.trim().replace(/\/+$/, '');
+      return /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(u) ? { u: u, k: c.supabaseAnonKey.trim() } : null;
+    });
+  }
+  function send(c, p) {
+    fetch(c.u + '/rest/v1/rpc/log_view', { method: 'POST', keepalive: true, headers: { apikey: c.k, Authorization: 'Bearer ' + c.k, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_path: p }) }).catch(function () {});
+  }
+  function count() {
+    if (!/\.github\.io$/.test(location.hostname)) return;
+    var p = '/goc' + (/\/ban-thu\//.test(location.pathname) ? '/ban-thu' : '') + (cur() ? '/' + cur() : '');
+    if (p === last) return; last = p;
+    cfgP().then(function (c) {
+      if (!c) return;
+      send(c, p);
+      try { var d = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Ho_Chi_Minh' }); if (localStorage.getItem('pl-khach') !== d) { localStorage.setItem('pl-khach', d); send(c, '_khach') } } catch (e) {}
+    });
+  }
+  addEventListener('hashchange', function () { if (!go()) { paint(); count() } });
   new MutationObserver(mount).observe(document.documentElement, { childList: true, subtree: false });
   document.addEventListener('DOMContentLoaded', mount);
   mount();
+  count();
 })();
