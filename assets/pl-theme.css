@@ -185,3 +185,6 @@ body>#root header.sticky{display:none!important}
  .plx-step{padding:8px 10px}
  .plx-guide-top{margin-bottom:8px}
 }
+.plx-head .acct{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:2px solid var(--edge);border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font:600 14px var(--font,system-ui);box-shadow:2px 2px 0 var(--edge);margin-left:8px}
+@media (max-width:1180px){.plx-head nav a{padding:8px 9px!important;font-size:13.5px!important}.plx-head .logo small{display:none}}
+@media (max-width:1020px){.plx-head nav{display:none}.plx-head .mnav{display:block;margin-left:8px}.plx-head .acct{margin-left:auto}}

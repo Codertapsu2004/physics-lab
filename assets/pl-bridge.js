@@ -14,11 +14,11 @@
     return false
   }
   if (go()) return;
-  var NAV = [['mo-hinh', 'Mô hình Vật lí', M + '#/'], ['on-tap', 'Ôn bài 10 · 11 · 12', M + '#/on-tap/10'], ['lab', 'Phòng thí nghiệm', '#lab'], ['doi-song', 'Vật lí đời sống', '#doi-song'], ['luyen-tap', 'Luyện thi', '#luyen-tap']];
+  var NAV = [['trang-chu', 'Trang chủ', M + '#/trang-chu'], ['kham-pha', 'Khám phá', M + '#/kham-pha'], ['lo-trinh', 'Lộ trình học', M + '#/lo-trinh'], ['lab', 'Phòng thí nghiệm', M + '#/phong-thi-nghiem'], ['luyen-tap', 'Góc luyện tập', M + '#/luyen-tap'], ['so-tay', 'Sổ tay của tôi', M + '#/so-tay']];
   function cur() {
     var h = location.hash;
     if (/^#(lab|tn-)/.test(h)) return 'lab';
-    if (/^#(doi-song|hs-)/.test(h)) return 'doi-song';
+    if (/^#(doi-song|hs-)/.test(h)) return 'kham-pha';
     if (/^#luyen-tap/.test(h)) return 'luyen-tap';
     return '';
   }
@@ -31,7 +31,7 @@
     if (!head) return;
     var on = cur();
     head.querySelector('nav').innerHTML = links(on);
-    head.querySelector('.mnav-panel').innerHTML = '<a href="' + M + '#/trang-chu">Trang chủ</a>' + links(on);
+    head.querySelector('.mnav-panel').innerHTML = links(on) + '<a href="' + M + '#/tai-khoan">Tài khoản</a>';
     var d = head.querySelector('details'); if (d) d.open = false;
   }
   function mount() {
@@ -39,7 +39,7 @@
     if (!head) {
       head = document.createElement('header');
       head.className = 'site-head plx-head';
-      head.innerHTML = '<div class="head-in"><a class="logo" href="' + M + '#/trang-chu" aria-label="Physics Lab, về trang chủ">' + LOGO + '<span><b>Physics Lab</b><small>Khám phá thế giới Vật lí</small></span></a><nav aria-label="Điều hướng chính"></nav><details class="mnav"><summary aria-label="Mở menu"><span></span><span></span><span></span></summary><div class="mnav-panel"></div></details></div>';
+      head.innerHTML = '<div class="head-in"><a class="logo" href="' + M + '#/trang-chu" aria-label="Physics Lab, về trang chủ">' + LOGO + '<span><b>Physics Lab</b><small>Hiểu thế giới bằng Vật lí</small></span></a><nav aria-label="Điều hướng chính"></nav><a class="acct in" href="' + M + '#/tai-khoan">Tài khoản</a><details class="mnav"><summary aria-label="Mở menu"><span></span><span></span><span></span></summary><div class="mnav-panel"></div></details></div>';
       paint();
     }
     if (head.parentNode !== document.body || document.body.firstChild !== head) document.body.insertBefore(head, document.body.firstChild);
