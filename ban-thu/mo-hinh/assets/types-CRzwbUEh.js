@@ -1,0 +1,1 @@
+const c=.25,o=.25,p=t=>[0,.1,.25,.5,1][t],a=t=>parseFloat(t.trim().replace(/\s/g,"").replace("−","-").replace(",","."));function i(t,s){const e=a(t),r=a(s);if(!isFinite(e)||!/^-?\d+([.,]\d+)?$/.test(t.trim().replace("−","-")))return!1;const n=(s.split(",")[1]??"").length;return Math.abs(e-r)<=.5*10**-n+1e-9}export{c as P,o as a,p,i as s};
